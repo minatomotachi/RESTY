@@ -1,0 +1,27 @@
+# Build directories
+obj/
+lib/
+bin/
+
+# Object files
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+example
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+

